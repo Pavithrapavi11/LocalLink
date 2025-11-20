@@ -1,0 +1,34 @@
+.rating-stars {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.rating-stars.small .star {
+  font-size: 1rem;
+}
+
+.rating-stars.medium .star {
+  font-size: 1.5rem;
+}
+
+.rating-stars.large .star {
+  font-size: 2rem;
+}
+
+.rating-stars .star {
+  color: #d1d5db;
+  transition: color 0.2s ease;
+}
+
+.rating-stars .star.filled {
+  color: #fbbf24;
+}
+
+.rating-stars.interactive .star {
+  cursor: pointer;
+}
+
+.rating-stars.interactive .star:hover {
+  color: #fbbf24;
+  transform: scale(1.1);
+}

@@ -1,0 +1,36 @@
+.category-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.category-header {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: white;
+  padding: 3rem 0;
+}
+
+.category-header h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.category-header p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+}
+
+.category-content {
+  flex: 1;
+  padding: 3rem 0;
+}
+
+.content-header {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .category-header h1 {
+    font-size: 2rem;
+  }
+}
